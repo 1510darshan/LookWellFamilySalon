@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Look Well Family Salon & Academy — Shirpur</title>
+<meta name="description" content="Look Well Family Salon & Academy, Shirpur — Hair, Skin, Nails & Make-Up. 4.9★ rated, 129 reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink: #2B0F1A;
+    --ink-soft: #43202D;
+    --gold: #F2AE1F;
+    --gold-soft: #FFCE5C;
+    --rosewood: #E63E6D;
+    --text-accent: #0E6F63;
+    --magenta: #E63E6D;
+    --teal: #1FB6A6;
+    --violet: #8B4FD9;
+    --ivory: #FFFBF3;
+    --blush: #FFE3EC;
+    --charcoal: #241A1D;
+    --line: rgba(43,15,26,0.12);
+    --shadow: 0 18px 40px rgba(43,15,26,0.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--charcoal);
+    font-family:'Work Sans', sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    color:var(--ink);
+    margin:0;
+  }
+  .mono{font-family:'Space Mono', monospace;}
+  a{color:inherit; text-decoration:none;}
+  img,svg{display:block; max-width:100%;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 28px;}
+  .eyebrow{
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+  }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:14px 26px;
+    border-radius:2px;
+    font-weight:600;
+    font-size:14.5px;
+    letter-spacing:0.02em;
+    cursor:pointer;
+    border:1px solid transparent;
+    transition:transform .25s ease, background .25s ease, color .25s ease, border-color .25s ease;
+  }
+  .btn:focus-visible{outline:2px solid var(--gold); outline-offset:3px;}
+  .btn-primary{background:var(--gold); color:var(--ink);}
+  .btn-primary:hover{transform:translateY(-2px); background:var(--gold-soft);}
+  .btn-ghost{border-color:rgba(250,245,236,0.4); color:var(--ivory);}
+  .btn-ghost:hover{border-color:var(--gold); color:var(--gold); transform:translateY(-2px);}
+  .btn-line{border-color:var(--ink); color:var(--ink);}
+  .btn-line:hover{background:var(--ink); color:var(--ivory); transform:translateY(-2px);}
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(250,245,236,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 28px;
+    max-width:1180px; margin:0 auto;
+  }
+  .brandmark{display:flex; align-items:center; gap:12px;}
+  .brandmark .monogram{
+    width:42px; height:42px; border-radius:50%;
+    border:1.5px solid var(--gold);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Fraunces', serif; font-weight:600; font-size:16px; color:var(--text-accent);
+    flex-shrink:0;
+  }
+  .brandmark .name{font-size:17px; font-weight:600; color:var(--ink); line-height:1.2;}
+  .brandmark .sub{font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-accent);}
+  nav.links{display:flex; gap:32px; align-items:center;}
+  nav.links a{font-size:14.5px; font-weight:500; color:var(--charcoal); position:relative; padding:4px 0;}
+  nav.links a::after{
+    content:''; position:absolute; left:0; bottom:-2px; width:0; height:1.5px; background:var(--gold);
+    transition:width .25s ease;
+  }
+  nav.links a:hover::after{width:100%;}
+  .nav-cta{display:flex; align-items:center; gap:18px;}
+  .menu-toggle{display:none; background:none; border:none; cursor:pointer; padding:6px;}
+  .menu-toggle span{display:block; width:22px; height:2px; background:var(--ink); margin:5px 0;}
+
+  @media(max-width:860px){
+    nav.links{display:none;}
+    .menu-toggle{display:block;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:radial-gradient(ellipse at 80% -10%, #B93A6B 0%, #6B2A6E 42%, var(--ink) 78%);
+    color:var(--ivory);
+    position:relative;
+    overflow:hidden;
+    padding:88px 0 100px;
+  }
+  .hero::before{
+    content:'';
+    position:absolute; inset:0;
+    background-image:radial-gradient(rgba(255,206,92,0.22) 1px, transparent 1.4px);
+    background-size:22px 22px;
+    opacity:0.6;
+  }
+  .hero::after{
+    content:'';
+    position:absolute; right:-120px; top:-120px; width:420px; height:420px; border-radius:50%;
+    background:radial-gradient(circle, rgba(31,182,166,0.35) 0%, transparent 70%);
+  }
+  .hero-grid{
+    position:relative; z-index:1;
+    display:grid; grid-template-columns:1.15fr 0.85fr; gap:56px; align-items:center;
+  }
+  .rating-badge{
+    display:inline-flex; align-items:center; gap:10px;
+    background:rgba(250,245,236,0.08);
+    border:1px solid rgba(228,201,122,0.35);
+    padding:8px 16px; border-radius:2px;
+    margin-bottom:26px;
+    font-size:13.5px;
+  }
+  .rating-badge .stars{color:var(--gold); letter-spacing:1px;}
+  .rating-badge b{font-family:'Space Mono', monospace; color:var(--gold-soft);}
+  .hero h1{
+    font-size:clamp(38px, 5vw, 60px);
+    line-height:1.05;
+    max-width:11ch;
+    margin-bottom:22px;
+    color:var(--ivory);
+  }
+  .hero h1 em{font-style:italic; color:var(--gold-soft); font-weight:500;}
+  .hero p.lede{
+    font-size:17.5px; max-width:46ch; color:rgba(250,245,236,0.78);
+    margin-bottom:30px;
+  }
+  .hero .addr{
+    display:flex; gap:10px; align-items:flex-start;
+    font-size:14px; color:rgba(250,245,236,0.65); max-width:38ch; margin-bottom:38px;
+  }
+  .hero-ctas{display:flex; gap:16px; flex-wrap:wrap; margin-bottom:44px;}
+  .cat-pills{display:flex; gap:10px; flex-wrap:wrap;}
+  .cat-pills span{
+    border:1px solid rgba(228,201,122,0.3);
+    padding:7px 16px; border-radius:999px;
+    font-size:12.5px; letter-spacing:0.03em; color:var(--gold-soft);
+    font-family:'Space Mono', monospace;
+  }
+
+  /* Hero illustration: mirror badge */
+  .hero-art{position:relative; display:flex; align-items:center; justify-content:center;}
+  .hero-art svg{width:100%; max-width:380px;}
+
+  /* ---------- SECTION HEADS ---------- */
+  .section{padding:96px 0;}
+  .section-head{max-width:640px; margin-bottom:56px;}
+  .section-head .eyebrow{margin-bottom:14px; display:block;}
+  .section-head h2{font-size:clamp(28px,3.4vw,40px); line-height:1.12;}
+  .section-head p{font-size:16px; color:var(--text-accent); margin-top:14px; max-width:52ch;}
+  .divider{
+    width:56px; height:2px; background:var(--gold); margin:18px 0 0;
+  }
+
+  /* ---------- SERVICES STRIP ---------- */
+  .services-strip{background:#EAF5F2;}
+  .services-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line);
+  }
+  .service-cell{
+    background:var(--ivory);
+    padding:38px 28px;
+    transition:background .25s ease;
+  }
+  .service-cell:hover{background:#fff;}
+  .service-cell .icon-wrap{
+    width:56px; height:56px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom:18px;
+  }
+  .service-cell .num{font-family:'Space Mono', monospace; font-size:12px; color:var(--gold); letter-spacing:0.1em;}
+  .service-cell h3{font-size:21px; margin:14px 0 8px;}
+  .service-cell p{font-size:14px; color:var(--text-accent); margin:0;}
+  .icon-hair{background:#FFE3EC;}
+  .icon-skin{background:#DFF7F3;}
+  .icon-nails{background:#F3E8FF;}
+  .icon-makeup{background:#FFF3D6;}
+  @media(max-width:760px){.services-grid{grid-template-columns:repeat(2,1fr);}}
+
+  /* ---------- TARIFF / PRICE LIST ---------- */
+  .tariff-wrap{display:grid; grid-template-columns:repeat(2,1fr); gap:40px 32px;}
+  @media(max-width:760px){.tariff-wrap{grid-template-columns:1fr;}}
+
+  .tariff-card{
+    background:#fff;
+    border:1px solid var(--line);
+    box-shadow:var(--shadow);
+    position:relative;
+    padding:34px 30px 26px;
+    transform:rotate(var(--tilt,0deg));
+    transition:transform .3s ease, box-shadow .3s ease;
+  }
+  .tariff-card:hover{transform:rotate(0deg) translateY(-4px); box-shadow:0 24px 50px rgba(43,15,26,0.16);}
+  .tariff-card:nth-child(odd){--tilt:-0.6deg;}
+  .tariff-card:nth-child(even){--tilt:0.6deg;}
+  .tariff-card::before{
+    content:'';
+    position:absolute; top:0; left:0; right:0; height:14px;
+    background-image:radial-gradient(circle at center, var(--ivory) 4.5px, transparent 4.6px);
+    background-size:24px 14px;
+    background-repeat:repeat-x;
+    background-position:12px 0;
+  }
+  .tariff-card .cat-label{
+    font-family:'Space Mono', monospace;
+    font-size:11.5px; letter-spacing:0.12em; text-transform:uppercase;
+    color:var(--gold); display:block; margin-bottom:4px;
+  }
+  .tariff-card h3{font-size:22px; margin-bottom:20px;}
+  .tariff-row{
+    display:flex; align-items:baseline; gap:8px;
+    padding:11px 0;
+    border-bottom:1px dotted var(--line);
+  }
+  .tariff-row:last-child{border-bottom:none;}
+  .tariff-row .item{font-size:15px; color:var(--charcoal);}
+  .tariff-row .fill{flex:1; border-bottom:1px dotted rgba(122,46,61,0.3); margin-bottom:5px;}
+  .tariff-row .price{font-family:'Space Mono', monospace; font-size:15px; font-weight:700; color:var(--text-accent); white-space:nowrap;}
+  .tariff-note{font-size:12px; color:rgba(36,26,29,0.55); margin-top:18px; font-style:italic;}
+
+  /* ---------- LOOKBOOK ---------- */
+  .lookbook{display:grid; grid-template-columns:repeat(4,1fr); gap:22px;}
+  @media(max-width:760px){.lookbook{grid-template-columns:repeat(2,1fr);}}
+  .look-card{
+    aspect-ratio:1/1.1;
+    border-radius:6px;
+    display:flex; align-items:flex-end;
+    padding:18px;
+    box-shadow:0 14px 30px rgba(43,15,26,0.16);
+    transition:transform .3s ease, box-shadow .3s ease;
+  }
+  .look-card:hover{transform:translateY(-6px) scale(1.02); box-shadow:0 20px 40px rgba(43,15,26,0.22);}
+  .look-card span{
+    font-family:'Fraunces', serif; font-weight:600; font-size:17px; color:#fff;
+    text-shadow:0 2px 10px rgba(0,0,0,0.25);
+  }
+
+  /* ---------- ACADEMY ---------- */
+  .academy{
+    background:radial-gradient(ellipse at 15% 20%, #4B2A6B 0%, #2B0F1A 60%);
+    color:var(--ivory);
+    position:relative;
+    overflow:hidden;
+  }
+  .academy .wrap{
+    display:grid; grid-template-columns:0.9fr 1.1fr; gap:56px; align-items:center;
+  }
+  @media(max-width:860px){.academy .wrap{grid-template-columns:1fr;}}
+  .academy .eyebrow{color:var(--gold-soft);}
+  .academy h2{color:var(--ivory); font-size:clamp(26px,3vw,36px); margin-bottom:18px;}
+  .academy p{color:rgba(250,245,236,0.72); font-size:16px; max-width:50ch; margin-bottom:26px;}
+  .academy-list{list-style:none; padding:0; margin:0; display:grid; gap:16px;}
+  .academy-list li{display:flex; gap:14px; align-items:flex-start; font-size:15px; color:rgba(250,245,236,0.85);}
+  .academy-list .tick{
+    width:22px; height:22px; border-radius:50%; border:1px solid var(--gold);
+    display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:1px;
+    color:var(--gold-soft); font-size:12px;
+  }
+  .academy-frame{
+    border:1px solid rgba(228,201,122,0.3);
+    padding:34px;
+    background:rgba(250,245,236,0.03);
+  }
+  .academy-frame .quote{font-family:'Fraunces', serif; font-style:italic; font-size:19px; line-height:1.5; color:var(--gold-soft);}
+  .academy-frame .who{margin-top:18px; font-family:'Space Mono', monospace; font-size:12px; letter-spacing:0.06em; color:rgba(250,245,236,0.55);}
+
+  /* ---------- VISIT / LOCATION ---------- */
+  .visit-grid{
+    display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:stretch;
+  }
+  @media(max-width:860px){.visit-grid{grid-template-columns:1fr;}}
+  .visit-card{
+    background:#fff; border:1px solid var(--line); box-shadow:var(--shadow);
+    padding:40px;
+  }
+  .visit-card .row{display:flex; gap:16px; margin-bottom:22px; align-items:flex-start;}
+  .visit-card .row .icon{
+    width:38px; height:38px; border-radius:50%; background:#E4F3F0;
+    display:flex; align-items:center; justify-content:center; flex-shrink:0; color:var(--text-accent);
+  }
+  .visit-card .row h4{font-family:'Fraunces', serif; font-size:16px; margin:0 0 4px; color:var(--ink);}
+  .visit-card .row p{margin:0; font-size:14.5px; color:var(--charcoal); line-height:1.55;}
+  .visit-card .row .stars-lg{color:var(--gold); letter-spacing:2px; font-size:15px;}
+
+  .map-card{
+    position:relative; border:1px solid var(--line); overflow:hidden;
+    min-height:340px;
+    background:
+      linear-gradient(rgba(43,15,26,0.55), rgba(43,15,26,0.55)),
+      repeating-linear-gradient(45deg, #d8c6b8 0 2px, #e7dacd 2px 40px);
+    display:flex; align-items:flex-end;
+  }
+  .map-card .pin{
+    position:absolute; top:44%; left:50%; transform:translate(-50%,-100%);
+    width:34px; height:34px; border-radius:50% 50% 50% 0; background:var(--gold);
+    transform-origin:bottom left; rotate:-45deg;
+    box-shadow:0 0 0 8px rgba(199,160,70,0.18);
+  }
+  .map-card .map-info{
+    position:relative; z-index:1; color:var(--ivory); padding:26px 30px; width:100%;
+    background:linear-gradient(0deg, rgba(43,15,26,0.9), transparent);
+  }
+  .map-card .map-info .eyebrow{color:var(--gold-soft); margin-bottom:8px; display:block;}
+  .map-card .map-info h4{font-family:'Fraunces', serif; font-size:19px; margin:0 0 16px; color:var(--ivory);}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink); color:rgba(250,245,236,0.6); padding:52px 0 30px;}
+  .footer-top{
+    display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:30px;
+    padding-bottom:34px; border-bottom:1px solid rgba(250,245,236,0.12);
+  }
+  footer .brandmark .name{color:var(--ivory);}
+  .footer-cats{display:flex; gap:22px; flex-wrap:wrap; font-size:13.5px;}
+  .footer-bottom{
+    padding-top:22px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    font-size:12.5px; letter-spacing:0.02em;
+  }
+
+  /* ---------- SCROLL REVEAL ---------- */
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1; transform:none; transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  @media(max-width:860px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-art{order:-1; margin-bottom:20px;}
+    .hero-art svg{max-width:220px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brandmark">
+      <div class="monogram">LW</div>
+      <div>
+        <div class="name">Look Well</div>
+        <div class="sub">Family Salon &amp; Academy</div>
+      </div>
+    </div>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#pricing">Price List</a>
+      <a href="#academy">Academy</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Look+Well+Family+Salon+%26+Academy+Reliance+Smart+Point+Shirpur+Maharashtra+425405" target="_blank" rel="noopener">Get Directions</a>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="rating-badge">
+        <span class="stars">★★★★★</span>
+        <b>4.9</b> on Google &nbsp;·&nbsp; <b>129</b> reviews
+      </div>
+      <h1>Look Well <em>Family</em> Salon &amp; Academy</h1>
+      <p class="lede">Shirpur's neighbourhood salon for hair, skin, nails &amp; make-up — where families come to look after themselves, and future stylists come to learn the craft.</p>
+      <div class="addr">
+        <span>📍</span>
+        <span>Reliance Smart Point, near Water Park, Shirpur, Maharashtra 425405</span>
+      </div>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#pricing">View Price List</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Look+Well+Family+Salon+%26+Academy+Reliance+Smart+Point+Shirpur+Maharashtra+425405" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+      <div class="cat-pills">
+        <span>HAIR</span><span>SKIN</span><span>NAILS</span><span>MAKE-UP</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 360 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="180" cy="180" r="150" stroke="#C7A046" stroke-width="1.4" stroke-dasharray="2 6"/>
+        <circle cx="180" cy="180" r="118" stroke="#E4C97A" stroke-width="1.2"/>
+        <ellipse cx="180" cy="150" rx="58" ry="70" stroke="#E4C97A" stroke-width="1.6"/>
+        <path d="M150 190 C150 230, 210 230, 210 190" stroke="#E4C97A" stroke-width="1.6"/>
+        <line x1="180" y1="220" x2="180" y2="260" stroke="#E4C97A" stroke-width="1.6"/>
+        <line x1="150" y1="260" x2="210" y2="260" stroke="#E4C97A" stroke-width="1.6"/>
+        <g transform="translate(178,90) rotate(20)">
+          <circle cx="-12" cy="0" r="9" stroke="#C7A046" stroke-width="1.6"/>
+          <circle cx="12" cy="14" r="9" stroke="#C7A046" stroke-width="1.6"/>
+          <line x1="-6" y1="-6" x2="30" y2="-40" stroke="#C7A046" stroke-width="1.6"/>
+          <line x1="6" y1="8" x2="30" y2="-40" stroke="#C7A046" stroke-width="1.6"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="services-strip" id="services">
+  <div class="wrap section" style="padding-top:72px; padding-bottom:0;">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>Four rooms, one philosophy</h2>
+      <p>Every service — from a quick trim to a full bridal look — is treated like it's the only appointment we have today.</p>
+      <div class="divider"></div>
+    </div>
+  </div>
+  <div class="services-grid reveal">
+    <div class="service-cell">
+      <div class="icon-wrap icon-hair">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M6 3c3 2 3 5 1 7-2 2-2 5 1 7M12 3c3 2 3 5 1 7-2 2-2 5 1 7M18 3c3 2 3 5 1 7-2 2-2 5 1 7" stroke="#E63E6D" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </div>
+      <span class="num">01 — HAIR</span>
+      <h3>Hair</h3>
+      <p>Cuts, colour, keratin &amp; spa treatments for men, women &amp; kids.</p>
+    </div>
+    <div class="service-cell">
+      <div class="icon-wrap icon-skin">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 3c4 4 7 8 7 11.5A7 7 0 1 1 5 14.5C5 11 8 7 12 3z" stroke="#1FB6A6" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </div>
+      <span class="num">02 — SKIN</span>
+      <h3>Skin</h3>
+      <p>Cleanups, facials &amp; targeted treatments for everyday glow.</p>
+    </div>
+    <div class="service-cell">
+      <div class="icon-wrap icon-nails">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="9" y="3" width="6" height="10" rx="3" stroke="#8B4FD9" stroke-width="1.8"/><path d="M9 13c0 4-3 4-3 8h12c0-4-3-4-3-8" stroke="#8B4FD9" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </div>
+      <span class="num">03 — NAILS</span>
+      <h3>Nails</h3>
+      <p>Pedicure &amp; nail care that finishes off the look properly.</p>
+    </div>
+    <div class="service-cell">
+      <div class="icon-wrap icon-makeup">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 20l6-6M9 15l7.5-7.5a2.1 2.1 0 0 1 3 3L12 18l-5 2 2-5z" stroke="#F2AE1F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      </div>
+      <span class="num">04 — MAKE-UP</span>
+      <h3>Make-Up</h3>
+      <p>Everyday to occasion make-up, done by trained hands.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Tariff Card</span>
+      <h2>Our Price List</h2>
+      <p>Pinned up at the counter, and right here too. Prices are indicative — please confirm at the salon, as they can vary by hair length or condition.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="tariff-wrap">
+
+      <div class="tariff-card reveal">
+        <span class="cat-label">Hair — Cut &amp; Styling</span>
+        <h3>Cut &amp; Styling</h3>
+        <div class="tariff-row"><span class="item">Male Haircut</span><span class="fill"></span><span class="price mono">On Request</span></div>
+        <div class="tariff-row"><span class="item">Female Haircut</span><span class="fill"></span><span class="price mono">On Request</span></div>
+        <div class="tariff-row"><span class="item">Protein Spa + Hair Cut</span><span class="fill"></span><span class="price mono">₹999</span></div>
+        <div class="tariff-row"><span class="item">L'Oréal Hair Spa + Hair Cut</span><span class="fill"></span><span class="price mono">₹999</span></div>
+      </div>
+
+      <div class="tariff-card reveal">
+        <span class="cat-label">Hair — Colour</span>
+        <h3>Colour &amp; Highlights</h3>
+        <div class="tariff-row"><span class="item">Root Touch-Up</span><span class="fill"></span><span class="price mono">₹999</span></div>
+        <div class="tariff-row"><span class="item">Root Touch-Up+ (Premium)</span><span class="fill"></span><span class="price mono">₹1999</span></div>
+        <div class="tariff-row"><span class="item">Partial Highlight</span><span class="fill"></span><span class="price mono">₹1999</span></div>
+        <div class="tariff-row"><span class="item">Global Hair Colour</span><span class="fill"></span><span class="price mono">₹4999</span></div>
+      </div>
+
+      <div class="tariff-card reveal">
+        <span class="cat-label">Waxing</span>
+        <h3>Waxing Services</h3>
+        <div class="tariff-row"><span class="item">Normal Wax (FA + FL + UA + Threading)</span><span class="fill"></span><span class="price mono">₹99</span></div>
+        <div class="tariff-row"><span class="item">Cream Wax (FA + FL + UA + Threading)</span><span class="fill"></span><span class="price mono">₹299</span></div>
+        <p class="tariff-note">FA: Full Arms · FL: Full Legs · UA: Underarms</p>
+      </div>
+
+      <div class="tariff-card reveal">
+        <span class="cat-label">Hair — Treatments</span>
+        <h3>Smoothening &amp; Botox</h3>
+        <div class="tariff-row"><span class="item">Keratin</span><span class="fill"></span><span class="price mono">₹2999</span></div>
+        <div class="tariff-row"><span class="item">Nanoplastia</span><span class="fill"></span><span class="price mono">₹2999</span></div>
+        <div class="tariff-row"><span class="item">Botox Treatment</span><span class="fill"></span><span class="price mono">₹4999</span></div>
+      </div>
+
+      <div class="tariff-card reveal">
+        <span class="cat-label">Skin &amp; Nails</span>
+        <h3>Skin, Facial &amp; Pedicure</h3>
+        <div class="tariff-row"><span class="item">Pedicure</span><span class="fill"></span><span class="price mono">₹499</span></div>
+        <div class="tariff-row"><span class="item">Cleanup</span><span class="fill"></span><span class="price mono">₹499</span></div>
+        <div class="tariff-row"><span class="item">Dandruff Treatment</span><span class="fill"></span><span class="price mono">₹699</span></div>
+        <div class="tariff-row"><span class="item">Korean Glass Facial</span><span class="fill"></span><span class="price mono">₹999</span></div>
+        <div class="tariff-row"><span class="item">Hydra Facial</span><span class="fill"></span><span class="price mono">₹1999</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">A Little Colour</span>
+      <h2>The Look Book</h2>
+      <p>A peek at the palette we work with across hair, skin, nails &amp; make-up.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="lookbook reveal">
+      <div class="look-card" style="background:linear-gradient(145deg,#FFB4C6,#E63E6D);">
+        <span>Hair Colour</span>
+      </div>
+      <div class="look-card" style="background:linear-gradient(145deg,#7BE0D4,#1FB6A6);">
+        <span>Facial &amp; Skin</span>
+      </div>
+      <div class="look-card" style="background:linear-gradient(145deg,#D9B8FF,#8B4FD9);">
+        <span>Nail Art</span>
+      </div>
+      <div class="look-card" style="background:linear-gradient(145deg,#FFE08A,#F2AE1F);">
+        <span>Make-Up</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="academy" id="academy">
+  <div class="wrap section">
+    <div class="reveal">
+      <span class="eyebrow">The Academy Side</span>
+      <h2>Where the next generation of stylists trains</h2>
+      <p>Look Well isn't only a salon chair — it's also a working classroom. Alongside every-day appointments, we train students in cutting, colour, spa &amp; make-up techniques on real, supervised floor time.</p>
+      <ul class="academy-list">
+        <li><span class="tick">✓</span> Hands-on training under working stylists, not just theory</li>
+        <li><span class="tick">✓</span> Covers hair, skin, nails &amp; make-up fundamentals</li>
+        <li><span class="tick">✓</span> A family-run salon that also builds local careers</li>
+      </ul>
+    </div>
+    <div class="academy-frame reveal">
+      <p class="quote">"A salon that teaches is a salon that never stops improving — every student's question sharpens the stylist's own hand."</p>
+      <p class="who">— LOOK WELL FAMILY SALON &amp; ACADEMY</p>
+    </div>
+  </div>
+</section>
+
+<section class="section visit" id="visit">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Find Us</span>
+      <h2>Visit the salon</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="visit-grid">
+      <div class="visit-card reveal">
+      <div class="row">
+        <div class="icon">📍</div>
+        <div>
+          <h4>Address</h4>
+          <p>Reliance Smart Point, near Water Park (opposite), Shirpur, Maharashtra 425405</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="icon">★</div>
+        <div>
+          <h4>Google Rating</h4>
+          <p class="stars-lg">★★★★★ <span class="mono" style="color:var(--charcoal); font-size:14px;">4.9 · 129 reviews</span></p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="icon">✂</div>
+        <div>
+          <h4>Categories</h4>
+          <p>Hair &nbsp;·&nbsp; Skin &nbsp;·&nbsp; Nails &nbsp;·&nbsp; Make-Up</p>
+        </div>
+      </div>
+      <a class="btn btn-primary" style="margin-top:8px;" href="https://www.google.com/maps/search/?api=1&query=Look+Well+Family+Salon+%26+Academy+Reliance+Smart+Point+Shirpur+Maharashtra+425405" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+
+    <div class="map-card reveal">
+      <div class="pin"></div>
+      <div class="map-info">
+        <span class="eyebrow">On the map</span>
+        <h4>Reliance Smart Point, opp. Water Park, Shirpur</h4>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Look+Well+Family+Salon+%26+Academy+Reliance+Smart+Point+Shirpur+Maharashtra+425405" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="brandmark">
+        <div class="monogram">LW</div>
+        <div>
+          <div class="name">Look Well Family Salon &amp; Academy</div>
+          <div class="sub" style="color:var(--gold-soft);">Shirpur, Maharashtra</div>
+        </div>
+      </div>
+      <div class="footer-cats">
+        <a href="#services">Hair</a>
+        <a href="#services">Skin</a>
+        <a href="#services">Nails</a>
+        <a href="#services">Make-Up</a>
+        <a href="#pricing">Price List</a>
+        <a href="#academy">Academy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Reliance Smart Point, near/opp. Water Park, Shirpur, Maharashtra 425405</span>
+      <span>4.9 ★ Google Rating · 129 Reviews</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // scroll reveal
+  const items = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:0.15});
+    items.forEach(i=>io.observe(i));
+  } else {
+    items.forEach(i=>i.classList.add('in'));
+  }
+
+  // mobile menu toggle -> simple show/hide of a generated panel
+  const toggle = document.querySelector('.menu-toggle');
+  if(toggle){
+    toggle.addEventListener('click', ()=>{
+      let panel = document.getElementById('mobile-panel');
+      if(!panel){
+        panel = document.createElement('div');
+        panel.id = 'mobile-panel';
+        panel.style.cssText = 'position:fixed;top:73px;left:0;right:0;background:#FAF5EC;border-bottom:1px solid rgba(43,15,26,0.12);padding:18px 28px;display:flex;flex-direction:column;gap:16px;z-index:60;';
+        panel.innerHTML = '<a href="#services">Services</a><a href="#pricing">Price List</a><a href="#academy">Academy</a><a href="#visit">Visit Us</a>';
+        document.body.appendChild(panel);
+      } else {
+        panel.remove();
+      }
+    });
+  }
+</script>
+
+</body>
+</html>
